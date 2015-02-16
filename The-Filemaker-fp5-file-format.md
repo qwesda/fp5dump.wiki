@@ -32,6 +32,10 @@ e.g. the block header `00 00 00017D27 00017D28 0003 0111` would tell us
 - it is not deleted
 - it is a data block
 - the previous block id is *0x00017D27*
-- the next block id is *0x00017D27*
+- the next block id is *0x00017D28*
 - *3* can be skipped if this block is not the entry point for the parser
 - the payload is *0x111* bytes long
+
+### Points of interest
+
+the ID for the block itself has to be derived from the context
