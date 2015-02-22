@@ -1,5 +1,3 @@
-# The Data Tree
-
 - `01` Search indices
   - `01/<field_id>` search index for field `<field_id>`
 - `02` File settings
