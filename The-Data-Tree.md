@@ -38,7 +38,7 @@
 - `0B` *Unknown*
 - `0C` *Unknown*
 - `0D` List of record IDs
-- `11` Scripte
+- `11` Scripts
   - `11/01` Script index
   - `11/03` Script order
   - `11/05` Script definition
