@@ -1,0 +1,57 @@
+# The Data Tree
+
+- `01` Search indices
+  - `01/<field_id>` search index for field `<field_id>`
+- `02` File settings
+- `03` Field definitions
+  - `03/01` Field index
+  - `03/02` Field types
+    - `03/02/01` List of Text Fields
+    - `03/02/02` List of Number Fields
+    - `03/02/03` List of Date Fields
+    - `03/02/04` List of Time Fields
+    - `03/02/05` List of Container Fields
+    - `03/02/06` List of Calculation Fields
+    - `03/02/07` List of Summary Fields
+    - `03/02/08` List of Global Fields
+  - `03/03` Field order
+  - `03/04` *Unknown*
+  - `03/05/<field_id>` Definition for field `<field_id>`
+    - `03/05/<field_id>/01` Label
+    - `03/05/<field_id>/02` Options
+    - `03/05/<field_id>/07` *Unknown*
+    - `03/05/<field_id>/08` *Unknown*
+    - `03/05/<field_id>/0E` *Unknown*
+    - `03/05/<field_id>/FC` *Unknown*
+  - `03/08` *Unknown*
+  - `03/0f` *Unknown*
+- `04` Layouts
+  - `04/01` Layout index
+  - `04/03` Layout order
+  - `04/05` Layout definition
+    - `04/05/<layout_id>/01` Label
+    - ... *unknown*
+- `05` Records
+  - `05/<record_id>`
+    - `05/<record_id>/<field_id>`
+    - `05/<record_id>/FC` the modification counter for the record
+- `06` *Unknown*
+- `0A` *Unknown*
+- `0B` *Unknown*
+- `0C` *Unknown*
+- `0D` List of record IDs
+- `11` Scripte
+  - `11/01` Script index
+  - `11/03` Script order
+  - `11/05` Script definition
+    - `11/05/<script_id>/01` Label
+    - ... *unknown*
+- `17` User/Permissions
+  - `17/05` User definition
+    - ... *unknown*
+  - `17/0E` User order
+- `19` Font names
+- `1F` Container *?*
+- `20` Connected FM files *?*
+- `21` Value lists *?*
+- `FB` Relations *?*
